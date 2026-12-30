@@ -1,6 +1,6 @@
 # SGCC – Sistema de Gestão de Cyber Café
 
-Projeto acadêmico de **arquitetura de software** e **gerenciamento de projetos**, desenvolvido na FATEC Praia Grande.
+Projeto acadêmico de **arquitetura de software** e **gerenciamento de projetos** concluído e arquivado (2025), desenvolvido na FATEC Praia Grande.
 
 > **Sobre este repositório:** o SGCC não foi implementado. Não há código-fonte: o repositório reúne a modelagem, a documentação de arquitetura e os artefatos de planejamento.
 
@@ -96,6 +96,12 @@ sgcc/
 ## Minha contribuição (Luan Tavares)
 - **Documento de arquitetura:** levantamento de requisitos, redação das seções 6.3 a 14, desenvolvimento de diagramas, formatação e padronização do DAS e inclusão dos anexos;
 - **Gestão de Projetos:** geração de ideias, coautoria do plano de gerenciamento do escopo, padronização e formatação de documentos.
+
+## Licença
+
+**SGCC (Sistema de Gestão de Cibercafés)** © 2025 pelos integrantes listados na seção [Equipe](#equipe) está licenciado sob a licença [Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)](https://creativecommons.org).
+
+[![Licença CC BY 4.0](https://creativecommons.org)](https://creativecommons.org)
 
 ## Créditos
 
